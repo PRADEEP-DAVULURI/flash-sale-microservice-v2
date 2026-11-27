@@ -2,6 +2,13 @@ spring:
   application:
     name: flash-sale-1
 
+  # 1. THIS TURNS ON THE H2 WEB CONSOLE
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  # 2. DATABASE CONFIGURATION
   datasource:
     url: jdbc:h2:mem:flashsale;DB_CLOSE_DELAY=-1
     driver-class-name: org.h2.Driver
@@ -16,6 +23,7 @@ spring:
   cache:
     type: simple  # Using in-memory cache so Redis isn't required to start
 
+  # 3. KAFKA CONFIGURATION
   kafka:
     bootstrap-servers: localhost:9092
     listener:
