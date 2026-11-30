@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport name="OrderStatement" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e3035182-73e3-4392-97a8-a81e1c314e5c">
+	<field name="id" class="java.lang.Long"/>
+	<field name="productId" class="java.lang.Long"/>
+	<field name="quantity" class="java.lang.Integer"/>
+	<field name="status" class="java.lang.String"/>
+	<field name="orderTime" class="java.time.LocalDateTime"/>
+	
+	<!-- Title Band -->
+	<title height="50" splitType="Stretch">
+		<element kind="staticText" uuid="ccbfe7a6-815b-4db0-b12d-60f7d6703613" x="190" y="10" width="180" height="30" bold="true">
+			<text><![CDATA[My Flash Sale Order History]]></text>
+		</element>
+	</title>
+	
+	<pageHeader height="20" splitType="Stretch"/>
+	
+	<!-- Column Headers -->
+	<columnHeader height="30" splitType="Stretch">
+		<element kind="staticText" uuid="6a4d09fc-255c-4ec3-9fe8-eca45cb88bf4" x="0" y="0" width="50" height="20" markup="none" bold="true">
+			<text><![CDATA[OrderID]]></text>
+		</element>
+		<element kind="staticText" uuid="2ee002ea-c3a4-4473-b0a1-d7eb0795a843" x="90" y="0" width="70" height="20" bold="true">
+			<text><![CDATA[Product ID]]></text>
+		</element>
+		<element kind="staticText" uuid="4726f49d-ffa4-4600-884d-b48253fc58fe" x="220" y="0" width="30" height="20" bold="true">
+			<text><![CDATA[Qty]]></text>
+		</element>
+		<element kind="staticText" uuid="bae3e122-0338-4de1-b599-44b286f50e6b" x="310" y="0" width="39" height="20" bold="true">
+			<text><![CDATA[Status]]></text>
+		</element>
+		<element kind="staticText" uuid="91656d90-1dfe-4583-8f5f-85cdc6fd6447" x="390" y="0" width="70" height="20" bold="true">
+			<text><![CDATA[Order Time]]></text>
+		</element>
+	</columnHeader>
+	
+	<!-- Detail (Data Rows) -->
+	<detail>
+		<band height="20" splitType="Stretch">
+			<element kind="textField" uuid="f17fe9c8-7875-410d-94b9-9ef8644acb1f" x="0" y="0" width="51" height="20">
+				<expression><![CDATA[$F{id}]]></expression>
+			</element>
+			<element kind="textField" uuid="a42a6227-df90-438f-af44-13c43e059af8" x="90" y="0" width="100" height="20">
+				<expression><![CDATA[$F{productId}]]></expression>
+			</element>
+			<element kind="textField" uuid="d6f5d9f5-9e29-4951-8d6c-f4c28f85aa07" x="220" y="0" width="100" height="20">
+				<expression><![CDATA[$F{quantity}]]></expression>
+			</element>
+			<element kind="textField" uuid="cdc9b0be-c007-43d8-a793-b24f033dead8" x="310" y="0" width="100" height="20">
+				<expression><![CDATA[$F{status}]]></expression>
+			</element>
+			<element kind="textField" uuid="247c9cd1-2170-4e5d-a3b4-afb53ca01dec" x="390" y="0" width="100" height="20">
+				<expression><![CDATA[$F{orderTime}]]></expression>
+			</element>
+		</band>
+	</detail>
+	
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
